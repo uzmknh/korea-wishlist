@@ -52,9 +52,10 @@
   footer{text-align:center;margin:56px 0 10px}
   .ko-bye{font-weight:900;font-size:1.9rem;letter-spacing:.04em;white-space:nowrap}
   .ko-bye span{display:inline-block;opacity:0;transform:translateY(22px)}
-  #bye.show .ko-bye span{animation:rise .5s cubic-bezier(.2,.9,.3,1.3) forwards;animation-delay:calc(var(--i) * .12s)}
+  #bye.show .ko-bye span{animation:rise 1.1s cubic-bezier(.2,.8,.3,1.15) forwards;animation-delay:calc(var(--i) * .28s)}
   @keyframes rise{to{opacity:1;transform:none}}
-  .ja-bye{margin-top:6px;color:var(--sub);font-size:.9rem;font-weight:700;opacity:0;transition:opacity .4s 1.6s}
+  .ja-bye{margin-top:6px;color:var(--sub);font-size:.9rem;font-weight:700;opacity:0;transition:opacity 0s}
+  #bye.show .ja-bye{transition:opacity .8s 3.8s}
   #bye.show .ja-bye{opacity:1}
 </style>
 </head>
@@ -98,6 +99,8 @@
     </div>
   </div>
 
+  <h2><span class="dot"><i style="background:var(--blue)"></i><i style="background:var(--pink)"></i><i style="background:var(--yellow)"></i></span>現地で食べてほしいもの</h2>
+
   <div class="row">
     <div class="pic">
       <div class="bubble"><b>わたしのひとこと</b>3XLの名に偽りなし。持った瞬間「重っ」て声が出る。キムチ×ツナマヨは正直ずるい。</div>
@@ -113,21 +116,7 @@
     </div>
   </div>
 
-  <h2><span class="dot"><i style="background:var(--blue)"></i><i style="background:var(--pink)"></i><i style="background:var(--yellow)"></i></span>行って・食べてほしいところ</h2>
-
-  <div class="place">
-    <div class="photos">
-      <img src="https://images.unsplash.com/photo-1770236597536-0f8d580e7a85?fm=jpg&q=70&w=900&fit=crop" alt="北村韓屋村の坂道" onerror="this.style.display='none'">
-      <img src="https://images.unsplash.com/photo-1780458715937-781ae003b160?fm=jpg&q=70&w=900&fit=crop" alt="韓屋の並ぶ路地" onerror="this.style.display='none'">
-    </div>
-    <div class="inner">
-      <span class="shop" style="background:var(--red)">鍾路・安国駅そば</span>
-      <h3>北村（プクチョン）韓屋村</h3>
-      <p>瓦屋根の韓屋が坂道にずらっと並ぶ街並み。路地の先にソウルのビルが見える景色が◎</p>
-      <div class="note"><b>注意！</b> まあまあ広いので、あまり奥まで進まなくても大丈夫です。</div>
-      <a class="map" href="https://www.google.com/maps/search/?api=1&query=%EB%B6%81%EC%B4%8C%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84" target="_blank" rel="noopener">📍 地図で見る</a>
-    </div>
-  </div>
+  <h2><span class="dot"><i style="background:var(--green)"></i><i style="background:var(--blue)"></i><i style="background:var(--pink)"></i></span>現地で買って食べてほしいもの</h2>
 
   <div class="row">
     <div class="pic">
@@ -145,6 +134,30 @@
   </div>
 
   <div class="place">
+    <div class="inner">
+      <span class="shop" style="background:var(--yellow);color:var(--ink)">ぜひ味見を</span>
+      <h3>ガーリックバターと海苔のチップス</h3>
+      <p>上のプレッツェルとキムブガク、自分の分も買って現地で食べてみてね。感想まってます！</p>
+    </div>
+  </div>
+
+  <h2><span class="dot"><i style="background:var(--pink)"></i><i style="background:var(--red)"></i><i style="background:var(--green)"></i></span>時間があれば行ってみてほしいところ</h2>
+
+  <div class="place">
+    <div class="photos">
+      <img src="https://images.unsplash.com/photo-1770236597536-0f8d580e7a85?fm=jpg&q=70&w=900&fit=crop" alt="北村韓屋村の坂道" onerror="this.style.display='none'">
+      <img src="https://images.unsplash.com/photo-1780458715937-781ae003b160?fm=jpg&q=70&w=900&fit=crop" alt="韓屋の並ぶ路地" onerror="this.style.display='none'">
+    </div>
+    <div class="inner">
+      <span class="shop" style="background:var(--red)">鍾路・安国駅そば</span>
+      <h3>北村（プクチョン）韓屋村</h3>
+      <p>瓦屋根の韓屋が坂道にずらっと並ぶ街並み。路地の先にソウルのビルが見える景色が◎</p>
+      <div class="note"><b>注意！</b> まあまあ広いので、あまり奥まで進まなくても大丈夫です。</div>
+      <a class="map" href="https://www.google.com/maps/search/?api=1&query=%EB%B6%81%EC%B4%8C%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84" target="_blank" rel="noopener">📍 地図で見る</a>
+    </div>
+  </div>
+
+  <div class="place">
     <div class="photos">
       <img src="https://mediahub.seoul.go.kr/uploads/mediahub/2024/05/YVnqcONKMPTblUyoDaBWSTQUuVsvomVh.jpg" alt="DDPデザインストアの店内" onerror="this.style.display='none'">
       <img src="https://mediahub.seoul.go.kr/uploads/mediahub/2024/05/MEWnMUFhFchuWFvzkPORxbXCzExarQDy.jpg" alt="DDPデザインストアの雑貨" onerror="this.style.display='none'">
@@ -154,14 +167,6 @@
       <h3>東大門DDPの雑貨屋さん</h3>
       <p>東大門デザインプラザ（DDP）の中の雑貨屋さんをのぞいてみて。写真は地下2階の「DDPデザインストア」。ソウルグッズや小物がいっぱい。</p>
       <a class="map" href="https://www.google.com/maps/search/?api=1&query=%EB%8F%99%EB%8C%80%EB%AC%B8%EB%94%94%EC%9E%90%EC%9D%B8%ED%94%8C%EB%9D%BC%EC%9E%90" target="_blank" rel="noopener">📍 地図で見る</a>
-    </div>
-  </div>
-
-  <div class="place">
-    <div class="inner">
-      <span class="shop" style="background:var(--yellow);color:var(--ink)">ぜひ味見を</span>
-      <h3>ガーリックバターと海苔のチップス</h3>
-      <p>上のプレッツェルとキムブガク、自分の分も買って現地で食べてみてね。感想まってます！</p>
     </div>
   </div>
 
@@ -198,7 +203,7 @@
     Array.from(t).forEach(function(c){var sp=document.createElement('span');sp.setAttribute('aria-hidden','true');
       sp.textContent=c===' '?'\u00a0':c;sp.style.setProperty('--i',i++);el.appendChild(sp);});
     var bye=document.getElementById('bye');
-    new IntersectionObserver(function(es,ob){es.forEach(function(e){if(e.isIntersecting){bye.classList.add('show');ob.disconnect();}})},{threshold:.8}).observe(bye);
+    new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){bye.classList.add('show');}else{bye.classList.remove('show');}})},{threshold:.8}).observe(bye);
   })();
   document.addEventListener('click',function(){document.querySelectorAll('.pic.open').forEach(function(o){o.classList.remove('open')})});
 </script>
