@@ -3,79 +3,142 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Korea Wishlist &amp; Picks 🇰🇷</title>
+<title>Korea Wishlist &amp; Picks</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500;700&family=Noto+Serif+KR:wght@600&family=Noto+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
 <style>
-  :root{--pink:#ff8fab;--pink-l:#ffe5ec;--mint:#b8f2e6;--ink:#4a3b47;--card:#fff;}
+  :root{
+    --paper:#f6f1e7;      /* 韓紙 */
+    --ink:#22262e;
+    --sub:#5d5a54;
+    --navy:#1f3047;
+    --red:#a8392c;        /* 丹青の朱 */
+    --line:#d9cfbd;
+  }
   *{box-sizing:border-box}
-  body{margin:0;font-family:"Hiragino Maru Gothic ProN","Rounded Mplus 1c","Noto Sans JP",sans-serif;
-    background:linear-gradient(180deg,var(--pink-l),#fff6e9 60%,#eafaf6);color:var(--ink);line-height:1.6}
-  main{max-width:520px;margin:0 auto;padding:24px 16px 48px}
-  header{text-align:center;margin-bottom:20px}
-  header .emoji{font-size:44px}
-  h1{font-size:1.5rem;margin:6px 0 4px}
-  header p{margin:0;font-size:.95rem;opacity:.8}
-  h2{font-size:1.15rem;margin:28px 0 12px;padding:6px 14px;background:var(--pink);color:#fff;border-radius:999px;display:inline-block}
-  .card{background:var(--card);border-radius:20px;padding:16px 18px;margin-bottom:14px;box-shadow:0 4px 14px rgba(255,143,171,.18)}
-  .card h3{margin:0 0 4px;font-size:1.05rem}
-  .card .sub{font-size:.85rem;opacity:.75;margin:0 0 10px}
-  .ko{display:block;background:var(--mint);border-radius:14px;padding:10px 12px;font-size:1.35rem;font-weight:bold;text-align:center;margin:8px 0}
-  .ko small{display:block;font-size:.75rem;font-weight:normal;opacity:.7}
-  .tag{display:inline-block;font-size:.75rem;background:var(--pink-l);border-radius:999px;padding:2px 10px;margin-right:4px}
-  .check{display:flex;gap:10px;align-items:center;margin:6px 0;font-size:.95rem}
-  .check input{width:22px;height:22px;accent-color:var(--pink)}
-  a.map{display:inline-block;margin-top:6px;padding:8px 14px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-size:.85rem}
-  footer{text-align:center;font-size:.8rem;opacity:.6;margin-top:32px}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:"Noto Sans JP","Hiragino Sans",sans-serif;line-height:1.75;font-size:15px}
+  /* 窓の格子（창살）模様の帯 */
+  .lattice{height:14px;background:
+    linear-gradient(90deg,transparent 46%,var(--navy) 46%,var(--navy) 54%,transparent 54%) 0 0/14px 14px,
+    linear-gradient(0deg,transparent 46%,var(--navy) 46%,var(--navy) 54%,transparent 54%) 0 0/14px 14px;
+    opacity:.85}
+  main{max-width:560px;margin:0 auto;padding:0 18px 56px}
+  header{text-align:center;padding:40px 0 28px}
+  header .ko-mark{font-family:"Noto Serif KR",serif;color:var(--red);letter-spacing:.3em;font-size:.85rem}
+  h1{font-family:"Noto Serif JP",serif;font-weight:700;font-size:1.9rem;letter-spacing:.04em;margin:6px 0 10px;color:var(--navy)}
+  header p{margin:0;color:var(--sub);font-size:.92rem}
+  .seal{display:inline-block;margin-top:16px;width:44px;height:44px;border:2px solid var(--red);color:var(--red);
+    border-radius:6px;font-family:"Noto Serif KR",serif;font-size:1.1rem;line-height:40px}
+  h2{font-family:"Noto Serif JP",serif;font-size:1.2rem;color:var(--navy);margin:40px 0 4px;display:flex;align-items:center;gap:10px}
+  h2::before{content:"";width:6px;height:22px;background:var(--red)}
+  .h2-sub{margin:0 0 16px;color:var(--sub);font-size:.85rem}
+  .item{display:flex;gap:16px;padding:18px 0;border-top:1px solid var(--line)}
+  .item:last-of-type{border-bottom:1px solid var(--line)}
+  .item .ph{flex:0 0 120px;height:120px;background:#fff;border:1px solid var(--line);border-radius:6px;
+    display:flex;align-items:center;justify-content:center;overflow:hidden;color:var(--sub);font-size:.75rem;text-align:center}
+  .item .ph img{width:100%;height:100%;object-fit:contain}
+  .item .body{flex:1;min-width:0}
+  .shop{font-size:.75rem;color:var(--red);letter-spacing:.05em}
+  h3{font-family:"Noto Serif JP",serif;font-size:1.05rem;margin:2px 0 6px}
+  .item p{margin:0 0 8px;font-size:.9rem;color:var(--sub)}
+  .ko{font-family:"Noto Serif KR",serif;font-size:1.25rem;background:#fff;border:1px solid var(--line);
+    border-left:3px solid var(--navy);border-radius:4px;padding:6px 10px;margin:6px 0}
+  .ko small{display:block;font-family:"Noto Sans JP",sans-serif;font-size:.72rem;color:var(--sub)}
+  .place{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-bottom:18px}
+  .place .photos{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--line)}
+  .place .photos img{width:100%;height:150px;object-fit:cover;display:block}
+  .place .inner{padding:16px 18px}
+  .place p{margin:0 0 8px;color:var(--sub);font-size:.9rem}
+  .note{background:#f9ece8;border-left:3px solid var(--red);padding:10px 12px;font-size:.88rem;color:var(--ink);margin:10px 0;border-radius:2px}
+  .note b{color:var(--red)}
+  a.map{display:inline-block;margin-top:4px;font-size:.85rem;color:var(--navy);text-decoration:none;border-bottom:1px solid var(--navy)}
+  .credit{font-size:.7rem;color:#8a857c;margin-top:36px;line-height:1.6}
+  .credit a{color:inherit}
+  footer{text-align:center;color:var(--sub);font-size:.85rem;margin-top:28px;font-family:"Noto Serif JP",serif}
 </style>
 </head>
 <body>
+<div class="lattice"></div>
 <main>
   <header>
-    <div class="emoji">🇰🇷🛍️💕</div>
+    <div class="ko-mark">서울 · 부탁 리스트</div>
     <h1>Korea Wishlist &amp; Picks</h1>
-    <p>いってらっしゃい！ついでにこれをお願い🙏<br>ハングルの部分は店員さんに見せてね</p>
+    <p>買ってきてほしいものと、行ってみてほしいところ。<br>ハングルの部分は、そのまま店員さんに見せてね。</p>
+    <div class="seal">부탁</div>
   </header>
 
-  <h2>🛒 買ってきてほしいもの</h2>
+  <h2>買ってきてほしいもの</h2>
+  <p class="h2-sub">見つけたらで大丈夫です</p>
 
-  <div class="card">
-    <span class="tag">オリーブヤング</span>
-    <h3>🥨 プレッツェル（ガーリックバター味）</h3>
-    <p class="sub">オリヤンで売ってるプレッツェル。いちばん欲しいのはこれ！</p>
-    <span class="ko">올리브영 버터갈릭 프레첼 있어요?<small>オリーブヤングのバターガーリック・プレッツェルありますか？</small></span>
-    <label class="check"><input type="checkbox"> ガーリックバター味</label>
-    <label class="check"><input type="checkbox"> あればソルトキャラメル味も！</label>
-    <span class="ko">솔티카라멜 맛도 있어요?<small>ソルトキャラメル味もありますか？</small></span>
-    <a class="map" href="https://www.google.com/maps/search/?api=1&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81" target="_blank" rel="noopener">📍 近くのオリーブヤングを探す</a>
+  <div class="item">
+    <div class="ph"><img src="https://dispatch.cdnser.be/cms-content/uploads/2021/01/09/10fc62f8-58e5-44c3-b770-28b720460827.jpg" alt="バターガーリック プレッツェル" onerror="this.replaceWith('写真を読み込めませんでした')"></div>
+    <div class="body">
+      <div class="shop">OLIVE YOUNG</div>
+      <h3>プレッツェル（ガーリックバター味）</h3>
+      <p>オリヤンのお菓子コーナーにあるプレッツェル。あればソルトキャラメル味も。</p>
+      <div class="ko">버터갈릭 프레첼 있어요?<small>バターガーリックのプレッツェルありますか？</small></div>
+      <div class="ko">솔티카라멜 맛도 있어요?<small>ソルトキャラメル味もありますか？</small></div>
+      <a class="map" href="https://www.google.com/maps/search/?api=1&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81" target="_blank" rel="noopener">近くのオリーブヤングを探す →</a>
+    </div>
   </div>
 
-  <div class="card">
-    <span class="tag">東遠（ドンウォン）</span>
-    <h3>🌿 ヤンバン キムブガク</h3>
-    <p class="sub">海苔のチップス。スーパーやコンビニで探してみて</p>
-    <span class="ko">양반 김부각<small>ヤンバン キムブガク</small></span>
-    <label class="check"><input type="checkbox"> 買えた！</label>
-    <a class="map" href="https://www.google.com/maps/search/?api=1&query=%EB%A7%88%ED%8A%B8" target="_blank" rel="noopener">📍 近くのマート（スーパー）を探す</a>
+  <div class="item">
+    <div class="ph"><img src="https://product-image.kurly.com/product/image/b91baa35-7dea-4647-98ed-649327dae71a.jpg" alt="東遠 ヤンバン キムブガク" onerror="this.replaceWith('写真を読み込めませんでした')"></div>
+    <div class="body">
+      <div class="shop">東遠 DONGWON</div>
+      <h3>ヤンバン キムブガク</h3>
+      <p>もち米の衣をつけて揚げた海苔のチップス。スーパーやコンビニで探してみて。</p>
+      <div class="ko">양반 김부각<small>ヤンバン キムブガク</small></div>
+      <a class="map" href="https://www.google.com/maps/search/?api=1&query=%EB%A7%88%ED%8A%B8" target="_blank" rel="noopener">近くのマート（スーパー）を探す →</a>
+    </div>
   </div>
 
-  <h2>✨ 行って・食べてほしい</h2>
+  <h2>行って・食べてほしいところ</h2>
+  <p class="h2-sub">時間があればぜひ</p>
 
-  <div class="card">
-    <h3>😋 ガーリックバター＆海苔のチップスを食べてみて</h3>
-    <p class="sub">上のプレッツェルとキムブガク、自分の分も買って現地で味見してね。感想まってます！</p>
-    <label class="check"><input type="checkbox"> プレッツェル食べた</label>
-    <label class="check"><input type="checkbox"> キムブガク食べた</label>
+  <div class="place">
+    <div class="photos">
+      <img src="https://images.unsplash.com/photo-1770236597536-0f8d580e7a85?fm=jpg&q=70&w=900&fit=crop" alt="北村韓屋村の坂道" onerror="this.style.display='none'">
+      <img src="https://images.unsplash.com/photo-1780458715937-781ae003b160?fm=jpg&q=70&w=900&fit=crop" alt="韓屋の並ぶ路地" onerror="this.style.display='none'">
+    </div>
+    <div class="inner">
+      <div class="shop">鍾路 · 安国駅そば</div>
+      <h3>北村（プクチョン）韓屋村</h3>
+      <p>瓦屋根の韓屋が坂道にずらっと並ぶ街並み。路地の向こうにソウルのビルが見える景色がきれいです。</p>
+      <div class="ko">북촌한옥마을<small>プクチョン ハノンマウル</small></div>
+      <div class="note"><b>注意</b>　まあまあ広いので、あまり奥まで進まなくても大丈夫です。</div>
+      <a class="map" href="https://www.google.com/maps/search/?api=1&query=%EB%B6%81%EC%B4%8C%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84" target="_blank" rel="noopener">地図で見る →</a>
+    </div>
   </div>
 
-  <div class="card">
-    <span class="tag">東大門</span>
-    <h3>🎁 東大門DDPにある雑貨屋さん</h3>
-    <p class="sub">東大門デザインプラザ（DDP）の中の雑貨屋さんをのぞいてみて！</p>
-    <span class="ko">동대문디자인플라자 (DDP)<small>東大門デザインプラザ</small></span>
-    <label class="check"><input type="checkbox"> 行った！</label>
-    <a class="map" href="https://www.google.com/maps/search/?api=1&query=%EB%8F%99%EB%8C%80%EB%AC%B8%EB%94%94%EC%9E%90%EC%9D%B8%ED%94%8C%EB%9D%BC%EC%9E%90" target="_blank" rel="noopener">📍 DDPを地図で見る</a>
+  <div class="place">
+    <div class="inner">
+      <div class="shop">東大門</div>
+      <h3>東大門DDPの雑貨屋さん</h3>
+      <p>東大門デザインプラザ（DDP）の中にある雑貨屋さんをのぞいてみて。</p>
+      <div class="ko">동대문디자인플라자 (DDP)<small>トンデムン デザインプラザ</small></div>
+      <a class="map" href="https://www.google.com/maps/search/?api=1&query=%EB%8F%99%EB%8C%80%EB%AC%B8%EB%94%94%EC%9E%90%EC%9D%B8%ED%94%8C%EB%9D%BC%EC%9E%90" target="_blank" rel="noopener">地図で見る →</a>
+    </div>
   </div>
 
-  <footer>気をつけていってらっしゃい ✈️ 楽しんでね！</footer>
+  <div class="place">
+    <div class="inner">
+      <div class="shop">ぜひ味見を</div>
+      <h3>ガーリックバターと海苔のチップス</h3>
+      <p>上のプレッツェルとキムブガク、自分の分も買って現地で食べてみてね。感想まってます。</p>
+    </div>
+  </div>
+
+  <footer>気をつけていってらっしゃい。</footer>
+
+  <div class="credit">
+    写真：北村韓屋村 — Jean Carlo Emer、Hongbin（<a href="https://unsplash.com/s/photos/bukchon-hanok-village" target="_blank" rel="noopener">Unsplash</a>）／
+    プレッツェル — <a href="https://www.dispatch.co.kr/2123723" target="_blank" rel="noopener">Dispatch</a>／
+    キムブガク — <a href="https://www.kurly.com/goods/1002193259" target="_blank" rel="noopener">Kurly</a>（商品画像）
+  </div>
 </main>
+<div class="lattice"></div>
 </body>
 </html>
